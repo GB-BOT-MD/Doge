@@ -139,12 +139,12 @@ ESCRIBE LOS SIGUIENTES COMANDOS UNO POR UNO:
 </a>
 
   ## `CREADOR  & PROPIETARIO DEL BOT` 
-<a href="https://github.com/Alba070503"><img src="https://github.com/Alba070503.png" width="250" height="250" alt="Alba070503"/></a>
+<a href="https://github.com/GB-BOT-MD/Doge/tree/GB-BOT-MD"><img src="https://github.com/GB-BOT-MD/Doge/tree/GB-BOT-MD.png" width="250" height="250" alt="Alba070503"/></a>
 
-`HokaruBot-MD - By @Alba070503 `
+`HokaruBot-MD - By @GB-BOT-MD `
 #### COLABORADORES 
 
-<a href="https://github.com/Alba070503-Official/MomoAyaseBot-MD/graphs/contributors">
+<a href="https://github.com/GB-BOT-MD/Doge/tree/GB-BOT-MD-Official/MomoAyaseBot-MD/graphs/contributors">
 <img src="https://contrib.rocks/image?repo=Alba070503-Official/MomoAyaseBot-MD"
 </a>
 
@@ -152,4 +152,4 @@ ESCRIBE LOS SIGUIENTES COMANDOS UNO POR UNO:
 <!-- prettier-ignore-end -->
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
-`HokaruBot-MD - Powered @Alba070503 `
+`HokaruBot-MD - Powered @GB-BOT-MD `
