@@ -1,4 +1,4 @@
-# ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ KoharuBot-MD ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆
+# ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ GB-BOT-MD ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆
 <p align="center">
   <img src="https://files.catbox.moe/8oepmx.jpg" alt="KoharuBot-MD" width="900"/>
 </p>
